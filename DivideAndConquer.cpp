@@ -701,6 +701,7 @@ void printMatrix(const vector<vector<int>> &mat, const string &name)
     cout << endl;
 }
 
+// to cahnge colors of console
 void setColor(int color)
 {
     HANDLE hConsole = GetStdHandle(STD_OUTPUT_HANDLE);
